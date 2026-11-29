@@ -1,0 +1,13 @@
+:root {
+  --bg-aluminum: #E4E5E7;
+  --surface-matte: #F2F3F5;
+  --surface-white: #FFFFFF;
+  --ink-carbon: #111111;
+  --ink-muted: #6B6B6B;
+  --border-neutral: #D1D3D6;
+  --accent-orange: #FF4D00;
+  --accent-blue: #0047AB;
+  --status-ok: #287A4B;
+  --status-warn: #D99000;
+  --status-crit: #FF4D00;
+}

@@ -1,0 +1,42 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: apishield-backend
+    ports:
+      - "8000:8000"
+    environment:
+      APP_NAME: APIShield
+      APP_ENV: docker_demo
+      DATABASE_URL: sqlite:////data/apishield.db
+      DATA_DIR: /data
+      MODELS_DIR: /models
+      MLFLOW_TRACKING_URI: /mlflow
+      ENABLE_MLFLOW: "true"
+      CORS_ORIGINS: http://localhost:5173,http://localhost:3000,http://localhost
+    volumes:
+      - ./data:/data
+      - ./models:/models
+      - ./mlflow:/mlflow
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health/live')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: apishield-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:80/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

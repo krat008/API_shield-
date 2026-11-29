@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+backend/.venv/
+
+# Build artifacts
+dist/
+dist-ssr/
+*.tgz
+.vercel/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Databases
+data/*.db
+*.sqlite3
+
+# ML generated artifacts
+models/*.joblib
+models/*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# SQLite temporary files
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Generated processed data
+data/processed/
+
+# TypeScript build cache
+*.tsbuildinfo

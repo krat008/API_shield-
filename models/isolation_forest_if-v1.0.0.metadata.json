@@ -1,0 +1,48 @@
+{
+  "model_type": "isolation_forest",
+  "version": "if-v1.0.0",
+  "feature_names": [
+    "method_encoded",
+    "endpoint_length",
+    "endpoint_depth",
+    "query_length",
+    "query_param_count",
+    "body_length",
+    "header_count",
+    "request_size",
+    "requests_per_minute",
+    "failed_auth_count",
+    "endpoint_diversity",
+    "user_agent_length",
+    "sql_indicator_count",
+    "xss_indicator_count",
+    "path_traversal_indicator_count",
+    "cmd_indicator_count",
+    "auth_endpoint_indicator",
+    "special_char_ratio",
+    "encoding_indicator_count",
+    "payload_entropy"
+  ],
+  "parameters": {
+    "n_estimators": 120,
+    "contamination": 0.08,
+    "max_samples": "auto",
+    "random_state": 42
+  },
+  "metrics": {
+    "eval_sample_size": 1800,
+    "flagged_anomaly_count": 697,
+    "flagged_anomaly_rate": 0.3872,
+    "mean_anomaly_score": 0.5446,
+    "p95_anomaly_score": 1.0,
+    "attack_detection_recall": 0.7199,
+    "anomaly_precision": 0.8924,
+    "anomaly_f1": 0.7969,
+    "dataset_size": 1800,
+    "baseline_sample_size": 936,
+    "training_time_seconds": 0.199
+  },
+  "synthetic_trained": true,
+  "artifact_path": "/Users/kartik/Downloads/mlops project/project/models/isolation_forest_if-v1.0.0.joblib",
+  "created_at": "2026-11-29T11:08:17.128778+00:00"
+}

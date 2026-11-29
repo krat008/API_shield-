@@ -1,0 +1,188 @@
+{
+  "model_type": "random_forest",
+  "version": "rf-v1.0.0",
+  "feature_names": [
+    "method_encoded",
+    "endpoint_length",
+    "endpoint_depth",
+    "query_length",
+    "query_param_count",
+    "body_length",
+    "header_count",
+    "request_size",
+    "requests_per_minute",
+    "failed_auth_count",
+    "endpoint_diversity",
+    "user_agent_length",
+    "sql_indicator_count",
+    "xss_indicator_count",
+    "path_traversal_indicator_count",
+    "cmd_indicator_count",
+    "auth_endpoint_indicator",
+    "special_char_ratio",
+    "encoding_indicator_count",
+    "payload_entropy"
+  ],
+  "classes": [
+    "Command Injection",
+    "Normal",
+    "Other Suspicious Activity",
+    "Path Traversal",
+    "SQL Injection",
+    "Suspicious Authentication",
+    "XSS"
+  ],
+  "parameters": {
+    "n_estimators": 140,
+    "max_depth": 14,
+    "min_samples_split": 4,
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "metrics": {
+    "accuracy": 1.0,
+    "precision_weighted": 1.0,
+    "recall_weighted": 1.0,
+    "f1_weighted": 1.0,
+    "f1_macro": 1.0,
+    "roc_auc": 1.0,
+    "roc_auc_note": "Computed via One-vs-Rest weighted AUC",
+    "confusion_matrix": [
+      [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        187,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        22,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        29,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        29,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32
+      ]
+    ],
+    "classes": [
+      "Command Injection",
+      "Normal",
+      "Other Suspicious Activity",
+      "Path Traversal",
+      "SQL Injection",
+      "Suspicious Authentication",
+      "XSS"
+    ],
+    "per_class_metrics": {
+      "Command Injection": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 25
+      },
+      "Normal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 187
+      },
+      "Other Suspicious Activity": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 22
+      },
+      "Path Traversal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 29
+      },
+      "SQL Injection": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 36
+      },
+      "Suspicious Authentication": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 29
+      },
+      "XSS": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 32
+      }
+    },
+    "eval_sample_size": 360,
+    "cv_f1_mean": 1.0,
+    "cv_f1_std": 0.0,
+    "dataset_size": 1800,
+    "train_sample_size": 1440,
+    "top_features": {
+      "cmd_indicator_count": 0.117,
+      "xss_indicator_count": 0.1142,
+      "sql_indicator_count": 0.1107,
+      "path_traversal_indicator_count": 0.1052,
+      "failed_auth_count": 0.0878,
+      "endpoint_diversity": 0.074,
+      "query_param_count": 0.0667,
+      "payload_entropy": 0.0616
+    },
+    "training_time_seconds": 0.928
+  },
+  "synthetic_trained": true,
+  "artifact_path": "/Users/kartik/Downloads/mlops project/project/models/random_forest_rf-v1.0.0.joblib",
+  "created_at": "2026-11-29T11:08:13.558506+00:00"
+}
