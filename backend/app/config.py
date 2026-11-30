@@ -24,7 +24,7 @@ class Settings(BaseSettings):
     MLFLOW_TRACKING_URI: str = str(BASE_DIR / "mlflow")
     ENABLE_MLFLOW: bool = True
 
-    MAX_UPLOAD_SIZE_MB: int = 10
+    MAX_UPLOAD_SIZE_MB: int = 200
     MAX_SIMULATION_RATE_PER_SEC: int = 10
     MAX_SIMULATION_DURATION_SEC: int = 600
 
