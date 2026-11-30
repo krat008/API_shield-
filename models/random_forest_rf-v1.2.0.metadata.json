@@ -1,0 +1,80 @@
+{
+  "model_type": "random_forest",
+  "version": "rf-v1.2.0",
+  "feature_names": [
+    "inter_api_access_duration(sec)",
+    "api_access_uniqueness",
+    "sequence_length(count)",
+    "vsession_duration(min)",
+    "num_sessions",
+    "num_users",
+    "num_unique_apis"
+  ],
+  "classes": [
+    "normal",
+    "outlier"
+  ],
+  "parameters": {
+    "n_estimators": 140,
+    "max_depth": 14,
+    "min_samples_split": 4,
+    "class_weight": null,
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "metrics": {
+    "accuracy": 1.0,
+    "precision_weighted": 1.0,
+    "recall_weighted": 1.0,
+    "f1_weighted": 1.0,
+    "f1_macro": 1.0,
+    "roc_auc": 1.0,
+    "roc_auc_note": "Computed via One-vs-Rest weighted AUC",
+    "confusion_matrix": [
+      [
+        221,
+        0
+      ],
+      [
+        0,
+        111
+      ]
+    ],
+    "classes": [
+      "normal",
+      "outlier"
+    ],
+    "per_class_metrics": {
+      "normal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 221
+      },
+      "outlier": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 111
+      }
+    },
+    "eval_sample_size": 332,
+    "cv_f1_mean": 1.0,
+    "cv_f1_std": 0.0,
+    "dataset_size": 1658,
+    "train_sample_size": 1326,
+    "top_features": {
+      "num_users": 0.3462,
+      "num_sessions": 0.2869,
+      "api_access_uniqueness": 0.1801,
+      "inter_api_access_duration(sec)": 0.1285,
+      "num_unique_apis": 0.035,
+      "sequence_length(count)": 0.0154,
+      "vsession_duration(min)": 0.0078
+    },
+    "training_time_seconds": 1.216
+  },
+  "synthetic_trained": false,
+  "artifact_path": "/models/random_forest_rf-v1.2.0.joblib",
+  "created_at": "2026-11-29T23:03:41.190512+00:00"
+}

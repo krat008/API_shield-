@@ -1,0 +1,70 @@
+{
+  "model_type": "logistic_regression",
+  "version": "lr-v1.2.0",
+  "feature_names": [
+    "inter_api_access_duration(sec)",
+    "api_access_uniqueness",
+    "sequence_length(count)",
+    "vsession_duration(min)",
+    "num_sessions",
+    "num_users",
+    "num_unique_apis"
+  ],
+  "classes": [
+    "normal",
+    "outlier"
+  ],
+  "parameters": {
+    "C": 1.0,
+    "max_iter": 600,
+    "class_weight": "balanced",
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "metrics": {
+    "accuracy": 0.994,
+    "precision_weighted": 0.994,
+    "recall_weighted": 0.994,
+    "f1_weighted": 0.994,
+    "f1_macro": 0.9932,
+    "roc_auc": 1.0,
+    "roc_auc_note": "Computed via One-vs-Rest weighted AUC",
+    "confusion_matrix": [
+      [
+        221,
+        0
+      ],
+      [
+        2,
+        109
+      ]
+    ],
+    "classes": [
+      "normal",
+      "outlier"
+    ],
+    "per_class_metrics": {
+      "normal": {
+        "precision": 0.991,
+        "recall": 1.0,
+        "f1_score": 0.9955,
+        "support": 221
+      },
+      "outlier": {
+        "precision": 1.0,
+        "recall": 0.982,
+        "f1_score": 0.9909,
+        "support": 111
+      }
+    },
+    "eval_sample_size": 332,
+    "cv_f1_mean": 0.9977,
+    "cv_f1_std": 0.0032,
+    "dataset_size": 1658,
+    "train_sample_size": 1326,
+    "training_time_seconds": 0.308
+  },
+  "synthetic_trained": false,
+  "artifact_path": "/models/logistic_regression_lr-v1.2.0.joblib",
+  "created_at": "2026-11-30T03:28:00.024822+00:00"
+}
